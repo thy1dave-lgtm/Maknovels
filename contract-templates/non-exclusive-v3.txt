@@ -1,0 +1,370 @@
+MAKNOVELS AUTHOR AGREEMENT
+Know Your Genre
+
+Contract Type: NON-EXCLUSIVE
+
+Contract Code: {{contract_code}}
+Agreement Date: {{agreement_date}}
+Effective Date: Date of Administrator countersignature.
+
+PARTIES
+
+MakNovels: {{company_legal_name}}, registered at {{company_address}}, referred to as "MakNovels" or "the Platform".
+
+Author: {{author_full_name}}, writing under the pen name {{author_pen_name}}, residing in {{author_country}}, with registered email {{author_email}}, referred to as "the Author".
+
+CONTRACT DETAILS
+
+- Book Title: {{book_title}}
+- Contract Type: NON-EXCLUSIVE
+- Administrator: {{administrator_name}}
+- Contract Status: Awaiting Author Signature
+
+1. DEFINITIONS
+
+1.1. "Book" means the literary work identified in this Agreement, including all chapters and updates published by the Author.
+
+1.2. "Platform" means the MakNovels website and officially supported applications.
+
+1.3. "Gems" means the digital credits readers use to unlock paid chapters.
+
+1.4. "Administrator" means an authorised MakNovels administrator responsible for reviewing applications, issuing agreements and countersigning agreements on behalf of MakNovels.
+
+1.5. "Net Revenue" means revenue actually received by MakNovels from the Book after applicable refunds, payment-provider fees and legally required deductions.
+
+1.6. "Fully Executed Agreement" means an agreement signed electronically by both the Author and the authorised MakNovels Administrator.
+
+2. NON-EXCLUSIVE CONTRACT
+
+2.1. This Agreement is non-exclusive.
+
+2.2. The Author may publish, distribute or license the Book on other websites, applications and publishing platforms.
+
+2.3. The Author grants MakNovels the non-exclusive permission to publish, display, distribute and promote the Book through the Platform.
+
+2.4. The Author must ensure that the MakNovels version remains original, complete and reasonably up to date.
+
+2.5. The Author must not submit content to MakNovels that unlawfully copies another person's work or violates another party's rights.
+
+2.6. The Author is not subject to the exclusive publishing restrictions contained in the Exclusive Author Agreement.
+
+2.7. Non-Exclusive Books are not eligible for bonuses reserved specifically for Exclusive Agreements, including the Exclusive signing bonus and Monthly Attendance Bonus, unless MakNovels expressly agrees otherwise in a separate written agreement.
+
+3. COPYRIGHT AND PUBLISHING RIGHTS
+
+3.1. The Author retains copyright ownership of the Book.
+
+3.2. The Author grants MakNovels a non-exclusive licence to publish, display, distribute and promote the Book through the Platform.
+
+3.3. MakNovels may use the Book's title, cover, synopsis, promotional excerpts, tags, pen name and author biography for Platform-related promotion.
+
+3.4. This Agreement does not automatically grant MakNovels film, television, translation, audiobook, merchandise, gaming or other adaptation rights.
+
+3.5. Additional rights require a separate written agreement accepted by both parties.
+
+3.6. The Author remains free to grant publishing rights to other platforms, subject to the Author's obligations under this Agreement.
+
+4. RIGHTS OF THE AUTHOR
+
+The Author has the right to:
+
+a. Retain copyright ownership of the Book.
+b. Publish the Book elsewhere.
+c. Receive credit under their chosen pen name.
+d. Receive the applicable revenue share and other earnings under Clause 9.
+e. Access available earnings and reading statistics.
+f. View Book performance information, including views, library additions and comments where available.
+g. Protect personal information and identity documents.
+h. Edit and improve chapters in accordance with Platform rules.
+i. Communicate with MakNovels administration.
+j. Receive an explanation when an application is rejected.
+k. Request human review of an automated content or originality decision.
+l. Request termination in accordance with Clause 15.
+m. Retain all rights not expressly granted to MakNovels.
+
+5. AUTHOR OBLIGATIONS
+
+The Author agrees to:
+
+a. Submit original work and respect the intellectual property rights of others.
+b. Confirm that they have the necessary rights to publish the Book.
+c. Keep the MakNovels version original, complete and reasonably up to date.
+d. Follow MakNovels' content standards.
+e. Avoid duplicate, fraudulent or deliberately repeated chapters.
+f. Provide accurate account and identity information.
+g. Maintain account security.
+h. Avoid artificial manipulation of views, earnings, rankings or reader activity.
+i. Disclose the use of AI tools where they have materially contributed to writing or creating the Book.
+j. Ensure that the Book does not violate applicable laws or the rights of other people.
+
+6. MAKNOVELS OBLIGATIONS
+
+MakNovels agrees to:
+
+a. Publish the Book after the Agreement is fully executed and publication requirements are satisfied.
+b. Provide reasonable opportunities for discovery and promotion under Platform policies.
+c. Maintain accurate earnings records.
+d. Apply the agreed revenue-sharing calculations.
+e. Protect the Author's personal information.
+f. Provide an administrative contact.
+g. Communicate material contractual changes that affect the Author.
+h. Apply publishing and administrative rules fairly.
+
+7. ADMINISTRATOR AUTHORITY
+
+7.1. The Administrator reviews applications, determines the proposed contract type, issues agreements and signs on behalf of MakNovels.
+
+7.2. The Administrator may approve or reject applications based on MakNovels' publishing requirements.
+
+7.3. The Administrator may mark a Book as Complete after the story has ended.
+
+7.4. The Administrator may lock or unlock chapters in accordance with the Platform's Pay To Read rules.
+
+7.5. The Administrator may review content, originality and account concerns and take reasonable action under this Agreement.
+
+7.6. Only authorised administrators may countersign agreements on behalf of MakNovels.
+
+8. PAY TO READ
+
+8.1. Certain chapters may be locked and unlocked by readers using Gems.
+
+8.2. Under this Non-Exclusive Agreement, chapters one (1) through five (5) will be free.
+
+8.3. Beginning with chapter six (6), chapters may be locked under the Platform's Pay To Read rules.
+
+8.4. The Administrator may lock or unlock chapters after Pay To Read has been enabled for the Author.
+
+8.5. MakNovels determines the Gem prices and the number of Gems required to unlock chapters.
+
+8.6. MakNovels will maintain records of applicable reader purchases and the corresponding revenue share.
+
+9. NON-EXCLUSIVE EARNINGS
+
+9.1. MakNovels receives the revenue generated from reader Gem purchases relating to the Book.
+
+9.2. The Author receives 50% of the applicable reader spending on the Book, calculated under the agreed revenue-sharing rules.
+
+9.3. MakNovels retains the remaining 50%.
+
+9.4. Each eligible Gem purchase must be recorded so that the Author's share and MakNovels' share can be calculated.
+
+9.5. The Author is not eligible for the Exclusive signing bonus or Exclusive Monthly Attendance Bonus under this Agreement.
+
+9.6. TIPS AND GIFTS
+
+Readers may send the Author gifts priced from US$1 to US$50.
+
+The applicable tip amount will be credited to the Author's earnings, subject to the payment-provider fees and applicable rules disclosed by MakNovels.
+
+9.7. REFERRAL BONUSES
+
+Any referral earnings will be governed by the Referral Program rules displayed in the Platform.
+
+9.8. PAYMENT SCHEDULE
+
+Earnings from one calendar month are scheduled for payment on the fifteenth (15th) day of the following month, subject to applicable payment arrangements and verification.
+
+9.9. The Author cannot request withdrawals outside the applicable payment schedule.
+
+9.10. The Author's income page should display the amount payable and the expected payment date.
+
+9.11. Payment must be sent to a valid payout method registered by the Author, subject to identity and payment verification.
+
+9.12. Mobile Money may be available in supported countries. Bank transfer or PayPal may be used where available.
+
+9.13. The Author is responsible for their own tax obligations unless the law requires MakNovels to withhold applicable taxes.
+
+9.14. Where an overpayment occurs because of a refund, reversal or administrative error, MakNovels may correct the balance in accordance with applicable law and provide an explanation.
+
+10. AUTHOR IDENTITY AND ACCOUNT
+
+10.1. The Author must provide accurate legal identity information and valid identification documents.
+
+10.2. The legal name recorded in the Author's account must match submitted identification documents, subject to lawful verification procedures.
+
+10.3. Once an agreement has been fully executed, changes to the legal identity attached to that agreement require an authorised verification and amendment process.
+
+10.4. MakNovels may investigate suspected duplicate accounts, impersonation or fraudulent activity.
+
+10.5. Identity documents must be stored securely and accessible only to authorised personnel.
+
+11. CONTENT STANDARDS
+
+11.1. The Book must comply with MakNovels' published content standards.
+
+11.2. MakNovels may restrict, hide or remove content that violates this Agreement, its content policies or applicable law.
+
+11.3. Except where immediate action is required for safety or legal reasons, the Author will receive an explanation before significant content removal.
+
+11.4. The Author may request a review of a content decision.
+
+12. UPDATES AND QUALITY
+
+12.1. Chapters should contain at least 700 words, with an ideal range of 700–1,100 words.
+
+12.2. The Author may edit their chapters, subject to applicable Platform rules.
+
+12.3. The Author should provide fourteen (14) calendar days' notice before removing a published chapter from a fully signed Book, unless an urgent legal or safety issue requires otherwise.
+
+12.4. If the Author does not update the Book for thirty (30) consecutive calendar days, MakNovels may mark it as paused after notifying the Author.
+
+12.5. The Author agrees to address reasonable concerns about plagiarism, repeated content and serious quality issues.
+
+13. PROMOTION
+
+13.1. Fully signed Books may appear in Discover, search and other Platform promotional areas.
+
+13.2. A Book cannot be treated as fully signed or eligible for signed-book promotion until both required signatures have been recorded.
+
+13.3. MakNovels determines promotional placement and duration.
+
+13.4. Promotional placement does not guarantee readership or earnings.
+
+13.5. Participation in contests and promotional activities is voluntary unless a separate agreement expressly provides otherwise.
+
+14. COMPLETED BOOKS
+
+14.1. The Administrator may mark a Book as Complete after its story has concluded.
+
+14.2. A Completed label may be displayed to readers.
+
+14.3. Completion does not cancel earnings already accrued or obligations that continue under this Agreement.
+
+15. TERMINATION
+
+15.1. Either party may request termination by giving thirty (30) calendar days' written notice.
+
+15.2. MakNovels may terminate this Agreement immediately in cases of serious misconduct, fraud, plagiarism, deliberate deception, unlawful content or other material breaches where immediate termination is justified.
+
+15.3. The Author may request termination if MakNovels materially breaches its contractual obligations and fails to correct the breach within fourteen (14) calendar days after receiving written notice, where the breach is capable of correction.
+
+15.4. Following termination:
+
+a. Earnings accrued up to the effective termination date remain subject to the applicable payment provisions.
+b. MakNovels may keep the Book available for up to thirty (30) calendar days to allow existing readers to complete their reading.
+c. Publishing rights granted under this Agreement will return to the Author after the applicable removal period.
+d. The Author remains free to publish the Book elsewhere.
+e. Confidentiality, privacy, outstanding payment and other provisions intended to survive termination will remain effective.
+
+16. CONFIDENTIALITY
+
+16.1. Both parties agree to protect confidential business information, private earnings information and personal information received through this Agreement.
+
+16.2. Either party may disclose relevant information to legal advisers, accountants or tax professionals where reasonably necessary.
+
+16.3. Disclosure required by law is permitted.
+
+17. PRIVACY AND DATA PROTECTION
+
+17.1. MakNovels may process the Author's personal information for application review, account administration, contract management, fraud prevention, payment administration and legal compliance.
+
+17.2. Personal information must not be publicly displayed or shared with unauthorised users.
+
+17.3. The Author's electronic signature and the final signed Agreement will be securely retained.
+
+17.4. The Author may request access to personal information held by MakNovels through its designated privacy contact.
+
+17.5. MakNovels will apply reasonable technical and organisational safeguards to protect personal information.
+
+18. RESPONSIBILITY
+
+18.1. Each party is responsible for losses arising from its own breach of this Agreement, subject to applicable law.
+
+18.2. Neither party will be liable for indirect or consequential losses to the extent permitted by applicable law.
+
+18.3. Nothing in this Agreement excludes responsibility that cannot legally be excluded or limited.
+
+18.4. Neither party is responsible for delays caused by events reasonably beyond its control, provided reasonable steps are taken to reduce the effects.
+
+19. GOVERNING LAW AND DISPUTES
+
+19.1. This Agreement shall be governed by the laws of {{governing_jurisdiction}}.
+
+19.2. The parties will first attempt to resolve disputes through good-faith discussions.
+
+19.3. If a dispute cannot be resolved within thirty (30) calendar days after written notice, either party may pursue the remedies available under the applicable law and jurisdiction.
+
+19.4. Nothing in this clause prevents either party from seeking urgent legal protection where necessary.
+
+20. ELECTRONIC SIGNATURES AND ACCEPTANCE
+
+20.1. MakNovels issues this Agreement to the Author through the Platform.
+
+20.2. The Author must review the entire Agreement and confirm acceptance before signing.
+
+20.3. The Author signs first using the Platform's electronic signature facility.
+
+20.4. After the Author signs, the contract status changes to Awaiting Administrator Signature.
+
+20.5. The authorised Administrator reviews the signed Agreement and countersigns it on behalf of MakNovels.
+
+20.6. The Agreement becomes fully executed only after both signatures have been recorded.
+
+20.7. An Author signature alone does not activate the Agreement or authorise publication as a fully signed Book.
+
+20.8. MakNovels will retain a final copy containing both signatures and the relevant signing dates.
+
+20.9. Electronic signatures may be used to the extent recognised by applicable law.
+
+21. GENERAL TERMS
+
+21.1. This Agreement constitutes the complete agreement between the parties concerning the Book and replaces earlier discussions on the same subject.
+
+21.2. Any amendment must be recorded in writing and accepted by both parties.
+
+21.3. The Author may not transfer this Agreement without MakNovels' written permission.
+
+21.4. If any provision is found invalid or unenforceable, the remaining provisions will continue to apply to the extent permitted by law.
+
+21.5. Formal notices may be sent through the registered email addresses and the Platform's official notification system.
+
+21.6. This Agreement is written in English.
+
+SIGNATURES
+
+AUTHOR
+
+Legal Name: {{author_full_name}}
+Pen Name: {{author_pen_name}}
+Electronic Signature: [Author's Drawn Signature]
+Date Signed: {{author_signed_date}}
+
+FOR MAKNOVELS
+
+Authorised Administrator: {{administrator_name}}
+Position: Administrator
+Electronic Signature: [Administrator's Drawn Signature]
+Date Signed: {{admin_signed_date}}
+
+SCHEDULE B — CONTENT STANDARDS
+
+This schedule applies to both agreements.
+
+The Book must not contain:
+
+1. Sexual content involving minors.
+2. Sexual content exceeding the Book's permitted content rating.
+3. Hate speech or discrimination targeting protected groups.
+4. Harassment, threats or targeted abuse against real people.
+5. Content promoting illegal activity or encouraging self-harm.
+6. Plagiarised or knowingly copied text.
+7. Scams, spam or unrelated advertising.
+8. Unauthorised private information belonging to other people.
+
+MakNovels may update its content standards and will notify authors.
+
+SHARED CONTRACT SUMMARY
+
+This summary does not replace or override the complete clauses of this Agreement.
+
+Term | Exclusive | Non-Exclusive
+Publishing elsewhere | Restricted during agreement | Permitted
+Copyright ownership | Author retains it | Author retains it
+Signing bonus | US$100 | Not applicable
+Monthly Attendance Bonus | US$150 when requirements are met | Not applicable
+MAB requirements | 50,000 words across at least 20 different days per month | Not applicable
+Free chapters | Initially free, subject to Pay To Read rules | Chapters 1–5
+Revenue share | Subject to applicable confirmed earnings arrangement | 50% of applicable reader spending
+Author signs first | Yes | Yes
+Administrator countersigns second | Yes | Yes
+Fully signed before signed-book publication | Yes | Yes

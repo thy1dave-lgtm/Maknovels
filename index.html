@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<meta name="description" content="Read free romance, fantasy, and drama novels. Free Gems every day."/>
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="MakNovels - Free Novels"/>
+<meta property="og:description" content="Read free romance, fantasy, and drama novels. Free Gems every day."/>
+<meta property="og:image" content="https://maknovels-5b393.web.app/logo.jpg"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="MakNovels - Free Novels"/>
+<meta name="twitter:description" content="Read free romance, fantasy, and drama novels. Free Gems every day."/>
+<meta name="twitter:image" content="https://maknovels-5b393.web.app/logo.jpg"/>
+<title>MakNovels - Free Novels</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:ital,wght@1,900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Dancing+Script:wght@700&family=Pacifico&family=Cinzel+Decorative:wght@700&family=Satisfy&family=Bangers&family=Orbitron:wght@800&family=Permanent+Marker&family=Righteous&family=Special+Elite&family=Oswald:wght@700&display=swap" rel="stylesheet">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('maknovels_theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="splashScreen" class="splash-screen"><img class="splash-logo splash-logo-dark" src="logo.jpg" alt="Maknovels logo"><img class="splash-logo splash-logo-light" src="logo-light.jpeg" alt="Maknovels logo"><div class="splash-brand">Maknovels</div><div class="splash-motto">Know Your Genre</div></div>
+<div id="libraryView" class="view"></div>
+<div id="discoverView" class="view active"></div>
+<div id="shortsView" class="view"></div>
+<div id="rankView" class="view"></div>
+<div id="profileView" class="view">
+ <div class="main">
+  <div class="visitor-bar" id="pbar"></div>
+  <div class="menu-group">
+   <div class="menu-row" onclick="openSub('authorSub')"><div class="menu-label">Author Center</div><svg class="chev" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></div>
+   <div class="menu-row" onclick="openSub('themeSub')"><div class="menu-label">Themes</div><svg class="chev" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></div>
+   <div class="menu-row" id="commentsRow" style="display:none" onclick="openSub('commentsSub')"><div class="menu-label">Comments<span class="bdg2" id="cmBadge"></span></div><svg class="chev" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></div>
+   <div class="menu-row" onclick="openSub('inboxSub')"><div class="menu-label">Inbox<span class="bdg2" id="ibBadge"></span></div><svg class="chev" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></div>
+   <div class="menu-row" id="adminMenu" style="display:none" onclick="openSub('adminSub')"><div class="menu-label">Admin</div><svg class="chev" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></div>
+   <div class="menu-row" onclick="openSub('gemsSub')"><div class="menu-label"><svg class="gem" viewBox="0 0 24 24"><path d="M6 3h12l4 6-10 12L2 9z"/><path d="M2 9h20M9 3l3 6 3-6M12 21L9 9M12 21l3-12"/></svg>Gems</div><svg class="chev" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></div>
+   <div class="menu-row" onclick="openFreeGemsInfo()"><div class="menu-label">How Free Gems Work</div><svg class="chev" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></div>
+   <div class="menu-row" onclick="openSub('contestSub')"><div class="menu-label">Contest</div><svg class="chev" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></div>
+  </div>
+  <div class="menu-row" onclick="openSub('helpSub')"><div class="menu-label">Help</div><svg class="chev" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></div>
+ </div>
+</div>
+<div id="authorSub" class="view">
+ <div class="topbar"><div class="back" onclick="openMain('profileView')">←</div><h1 id="authorTitle">Author Center</h1><div id="addBook" class="back" style="margin-left:auto;display:none;font-size:22px" onclick="startCreate()">+</div></div>
+ <div id="authorBody" class="main"></div>
+ <div id="authorNav" class="anav"><div data-t="stories" onclick="aTab('stories')" class="active"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="4" height="16" rx="1"/><rect x="10" y="8" width="4" height="12" rx="1"/><path d="M17 20L20.5 6"/></svg>Stories</div><div data-t="calendar" onclick="aTab('calendar')"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>Calendar</div><div data-t="comments" onclick="aTab('comments')"><svg viewBox="0 0 24 24"><path d="M20 11.5a7.5 7.5 0 0 1-8 7.5 8.5 8.5 0 0 1-4-.9L4 20l1-3.5a7 7 0 0 1-1-4.5A7.5 7.5 0 0 1 12 4a7.5 7.5 0 0 1 8 7.5Z"/></svg>Comments</div><div data-t="income" onclick="aTab('income')"><svg viewBox="0 0 24 24"><path d="M3 8V6a2 2 0 0 1 2-2h12v4"/><rect x="3" y="8" width="18" height="12" rx="3"/><circle cx="16.5" cy="14" r="1.2"/></svg>Income</div></div>
+</div>
+<div id="commentsSub" class="view"><div class="topbar"><div class="back" onclick="openMain('profileView')">←</div><h1>Comments</h1></div><div id="commentsBody" class="main"></div></div>
+<div id="adminSub" class="view"><div class="topbar"><div class="back" onclick="openMain('profileView')">←</div><h1>Admin</h1></div><div id="adminBody" class="main"></div></div>
+<div id="inboxSub" class="view"><div class="topbar"><div class="back" onclick="inboxBack()">←</div><h1>Inbox</h1></div><div id="inboxBody" class="main"></div></div>
+<div id="gemsSub" class="view"><div class="topbar"><div class="back" onclick="openMain('profileView')">←</div><h1>Gems</h1></div><div id="gemsBody" class="main"></div></div>
+<div id="helpSub" class="view"><div class="topbar"><div class="back" onclick="openMain('profileView')">←</div><h1>Help</h1></div><div id="helpBody" class="main"></div></div>
+<div id="mflow" class="mflow">
+<div class="mtop"><span class="mback" onclick="flowBack()">‹</span><b id="mTitle">Novel Information</b></div>
+<div class="mbody">
+<div id="s1">
+<div class="crow"><div class="cbox" id="cbox" onclick="$('csheet').classList.add('show')"><span class="cover-placeholder-m" aria-label="Book cover placeholder">M</span></div><div><div style="font-size:17px;font-weight:700"><span style="color:#FF7A18">*</span>Book Cover</div><div class="dim">Cover size: 600*800;</div><div class="dim">File format: .jpg .png .webp;</div></div></div>
+<div class="lbl"><span><i>*</i>Book Title</span><span class="dim" id="tc">0/60</span></div>
+<input id="ttl" class="tin" autocomplete="off" placeholder="The title has a limit of 60 characters." oninput="if(this.value.length>60)this.value=this.value.slice(0,60);S.title=this.value;$('tc').textContent=this.value.length+'/60';chk1()">
+<div class="mrow" style="margin-top:6px"><span><i style="color:#FF7A18;font-style:normal">*</i>Language</span><span>ENGLISH ›</span></div>
+<div class="lbl"><span><i>*</i>Target Audience</span></div>
+<div class="mchips"><div class="mchip" onclick="pick(this,'aud','Female')">Female</div><div class="mchip" onclick="pick(this,'aud','Male')">Male</div></div>
+<div class="lbl"><span><i>*</i>Content Rating</span></div>
+<div class="mchips"><div class="mchip" onclick="pick(this,'rating','4+')">4+</div><div class="mchip" onclick="pick(this,'rating','12+')">12+</div><div class="mchip" onclick="pick(this,'rating','16+')">16+</div><div class="mchip" onclick="pick(this,'rating','18+')">18+</div></div>
+<button class="mbtn" id="n1" style="margin-top:44px" disabled onclick="show(1)">NEXT</button>
+</div>
+<div id="s2" style="display:none">
+<div class="mrow"><span><i style="color:#FF7A18;font-style:normal">*</i>Novel Type</span><span>Original ›</span></div>
+<div class="mrow" onclick="openGenre()"><span><i style="color:#FF7A18;font-style:normal">*</i>Genre</span><span id="gv">›</span></div>
+<div class="mrow" onclick="openTags()"><span><i style="color:#FF7A18;font-style:normal">*</i>Tags</span><span>Edit Tags ›</span></div>
+<div class="dim">Pick at least one tag from each category: Style, Character and Setting. Maknovels will promote your book to readers who share your tags.</div>
+<div id="selT" class="mchips" style="margin-top:12px"></div>
+<div class="lbl"><span><i>*</i>Synopsis</span></div><div class="dim" style="margin:0 0 8px">Describe your story in 20 to 300 words.</div>
+<textarea id="syn" style="width:100%;min-height:170px;background:var(--card);border:1px solid var(--border);border-radius:10px;padding:12px;color:#fff;font-size:14px;outline:0" oninput="S.syn=this.value;chk2()"></textarea>
+<div style="text-align:right" class="dim"><span id="wc">0</span> Words</div>
+<div style="display:flex;gap:12px;margin-top:24px"><button class="mbtn2" onclick="show(0)">BACK</button><button class="mbtn" style="flex:1" id="n2" disabled onclick="review()">COMPLETE</button></div>
+</div>
+<div id="s3" style="display:none">
+<div style="text-align:center"><img id="rCover" style="width:150px;height:200px;object-fit:cover;border-radius:10px;border:1px solid var(--orange);box-shadow:0 0 24px rgba(255,122,24,.35)"></div>
+<div class="rv">TITLE</div><div class="rvv" id="rT" style="font-weight:700;font-size:19px"></div>
+<div class="rv">GENRE</div><div class="rvv" id="rG"></div>
+<div class="rv">TAGS</div><div id="rTags"></div>
+<div class="rv">SYNOPSIS</div><div class="rvv" id="rS" style="color:#ddd;white-space:pre-wrap"></div>
+<button class="mbtn" style="margin:30px 0 20px;background:var(--orange)" onclick="finish()">Finish</button>
+</div>
+</div></div>
+
+<div id="csheet" class="msheet" onclick="if(event.target===this)this.classList.remove('show')"><div class="msbox"><div style="font-weight:800;font-size:17px;margin-bottom:6px">Edit the book cover</div><div class="mitem" style="position:relative"><input type="file" id="fileIn" accept="image/jpeg,image/png,image/webp" onchange="pickFile(this)" style="position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:0"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#FF7A18" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4M7 9l5-5 5 5M4 20h16"/></svg>Book covers on your device</div><div class="mitem" onclick="removeSelectedCover()" style="color:#ff5a5a">Remove selected cover</div></div></div>
+<div id="gsheet" class="msheet"><div class="msbox"><div style="display:flex;justify-content:space-between"><b style="font-size:17px">Genre</b><span style="color:var(--orange);font-weight:800;cursor:pointer" onclick="$('gsheet').classList.remove('show')">Done</span></div><div id="gl"></div></div></div>
+<div id="tsheet" class="msheet"><div class="msbox"><b style="font-size:17px">Tags</b><div class="mtabs" id="mtabs"></div><div class="dim" id="thint" style="margin:0 0 8px"></div><div class="tagscroll" id="tl"></div><div style="display:flex;gap:12px;margin-top:16px"><button class="mbtn2" onclick="$('tsheet').classList.remove('show')">Cancel</button><button class="mbtn" style="flex:1" onclick="saveTags()">OK</button></div></div></div>
+<div id="chflow" class="mflow" style="z-index:45"><div class="mtop"><span class="mback" onclick="closeCh()">‹</span><b id="chTitle"></b></div><div class="ctabs"><div id="ctD" class="ctab on" onclick="chTab('d')">Draft</div><div id="ctP" class="ctab" onclick="chTab('p')">Published</div></div><div id="chList" style="padding-bottom:110px"></div><div class="fab" onclick="newCh()">+</div></div>
+<div id="edflow" class="mflow" style="z-index:48;overflow:hidden"><div class="mtop"><span class="mback" onclick="saveExit()">‹</span><b style="flex:1;text-align:left;margin:0 0 0 12px;font-size:16px;cursor:pointer" onclick="saveExit()">Save&amp;Exit</b><span class="bookbtn" onclick="openRel()"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c-1.5-1.5-4-2-8-2v14c4 0 6.5.5 8 2 1.5-1.5 4-2 8-2V4c-4 0-6.5.5-8 2z"/><path d="M12 6v14"/></svg></span></div><input id="edT" class="edt" placeholder="Chapter title" oninput="edCount()"><textarea id="edX" class="edx" placeholder="text" oninput="edCount()"></textarea><div id="edMsg" style="display:none;padding:10px 16px;font-weight:800;font-size:15px;text-align:center;background:var(--card)"></div><div class="edfoot"><span id="edW">0</span> Words (Ideal word count: 700-1100)</div></div>
+<div id="rsheet" class="msheet" style="z-index:70" onclick="if(event.target===this)this.classList.remove('show')"><div class="msbox"><div style="font-size:22px;font-weight:800">Publish</div><div style="font-weight:800;font-size:17px;margin:18px 0 14px" id="rBook"></div><div class="mrow" style="cursor:default"><span>Chapter type</span><span>Normal chapter</span></div><div class="mrow" style="cursor:default"><span>Word counts</span><span id="rW">0</span></div><div id="rNote" style="color:#ff5a5a;font-size:12px;margin-top:10px;display:none">At least 700 words are required to publish.</div><div class="mrow" style="cursor:default;margin-top:8px"><span>Schedule (optional)</span><span><input id="rSch" type="datetime-local" style="background:transparent;border:0;color:#fff;font-size:12px"></span></div><div style="display:flex;gap:10px;margin-top:22px"><button class="mbtn2" style="border-color:#555;color:#ccc" onclick="$('rsheet').classList.remove('show')">Cancel</button><button class="mbtn2" onclick="relSave()">Save</button><button class="mbtn" style="flex:1;width:auto" id="rPub" onclick="relPub()">Publish</button></div></div></div>
+<div id="cflow" class="mflow" style="z-index:50"><div class="mtop"><span class="mback" onclick="cBack()">‹</span><b>Contract Application</b></div><div class="mbody" id="cBody"></div></div>
+<div id="warn" class="msheet" style="z-index:75;align-items:center"><div class="mdl"><div style="text-align:center;font-size:20px;font-weight:800;margin-bottom:12px">Before You Begin</div><div class="dim" style="font-size:14px;line-height:1.55;margin:0">1. The details you give in this form are used only for your contract and are never shared with third parties. We need them to confirm that the contract is legally valid, and by submitting you confirm that everything is true and accurate to the best of your knowledge.<br>2. For account safety, each account needs its own unique personal details, so please do not create extra accounts to apply again.</div><button class="mbtn" style="margin-top:18px" onclick="startContract()">OK</button></div></div>
+<div id="srflow" class="mflow" style="z-index:51"><div class="mtop" style="gap:10px"><span class="mback" onclick="closeSearch()">‹</span><div class="spill" style="padding:8px 14px"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="sq" autocomplete="off" placeholder="Search books, authors, shorts..." oninput="renderSearch()" onkeydown="if(event.key==='Enter')sCommit()" style="flex:1;min-width:0;background:transparent;border:0;color:#fff;outline:0;font-size:14px"><span id="sx" onclick="$('sq').value='';renderSearch()" style="display:none;font-size:22px;line-height:1;color:var(--gray);cursor:pointer">×</span></div><div class="catb" onclick="openCats()">Cats.</div></div><div id="sbody" class="mbody"></div></div>
+<div id="bkflow" class="mflow" style="z-index:52" onscroll="$('bkbar').classList.toggle('sc',this.scrollTop>150)"><div class="bkbar" id="bkbar"><span class="mback" onclick="closeBook()">‹</span><b id="bkT"></b><span class="bkic" onclick="reportBook()"><svg viewBox="0 0 24 24"><path d="M5 21V4h13l-2 4 2 4H5"/></svg></span><span class="bkic" onclick="shareBk()"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.6l6.8-4M8.6 13.4l6.8 4"/></svg></span></div><div id="bkBody" style="padding-bottom:100px"></div><div class="bfoot" id="bkFoot"></div></div>
+<div id="auflow" class="mflow" style="z-index:54;overflow:hidden"><div class="mtop" style="position:absolute;left:0;right:0;background:transparent;border:0;z-index:5"><span class="mback" onclick="$('auflow').classList.remove('show')">‹</span></div><div id="auBody" style="display:flex;flex-direction:column;height:100%"></div></div>
+<div id="rdflow" class="mflow" style="z-index:53" oncontextmenu="return false" oncopy="return false" oncut="return false" ondragstart="return false" onselectstart="return false"><div id="rdwm"></div><div class="mtop"><span class="mback" onclick="$('rdflow').classList.remove('show');renderBook(rdId)">‹</span><b id="rdT" style="font-size:15px"></b><span onclick="rdSet()" style="color:var(--orange);font-weight:800;font-size:18px;cursor:pointer">Aa</span></div><div class="mbody" id="rdBody" style="padding-bottom:40px"></div></div>
+<div id="xsheet" class="msheet" style="z-index:70" onclick="if(event.target===this)xc()"><div class="msbox" id="xbox"></div></div>
+<div id="contestSub" class="view"><div class="topbar"><div class="back" onclick="openMain('profileView')">←</div><h1>Contests</h1></div><div id="contestBody" class="main"></div></div>
+<div id="leaderboardSub" class="view"><div class="topbar"><div class="back" onclick="openSub('contestSub')">←</div><h1>Leaderboards</h1></div><div id="leaderboardBody" class="main"></div></div>
+<div id="notificationsSub" class="view"><div class="topbar"><div class="back" onclick="openMain('discoverView')">←</div><h1>Notifications</h1></div><div id="notificationsBody" class="main"></div></div>
+<div id="profSub" class="view"><div class="topbar"><div class="back" onclick="openMain('profileView')">←</div><h1>Edit Profile</h1></div><div id="profBody" class="main"></div></div>
+<div id="themeSub" class="view"><div class="topbar"><div class="back" onclick="openMain('profileView')">←</div><h1>Themes</h1></div><div class="main"><p class="dim" style="font-size:14px;margin:0 0 16px">Choose how MakNovels looks on this device.</p><div class="theme-options"><button id="themeDark" class="theme-option" type="button" onclick="setTheme('dark')"><span><b>Dark theme</b><small>Dark backgrounds and warm orange accents</small></span><span class="theme-check" aria-hidden="true"></span></button><button id="themeLight" class="theme-option" type="button" onclick="setTheme('light')"><span><b>Light theme</b><small>White backgrounds with teal green accents</small></span><span class="theme-check" aria-hidden="true"></span></button></div></div></div>
+<div id="payinfoSub" class="view"><div class="topbar"><div class="back" onclick="openAuthorBack()">←</div><h1>Payment Info</h1></div><div id="payBody" class="main"></div></div>
+<div id="withdrawSub" class="view"><div class="topbar"><div class="back" onclick="openAuthorBack()">←</div><h1>Withdraw</h1></div><div id="wdBody" class="main"></div></div>
+<div id="authflow" class="mflow" style="z-index:69"><div class="mtop"><span class="mback" onclick="$('authflow').classList.remove('show')">‹</span><b id="authT">Sign in</b></div><div class="mbody" id="authBody"></div></div>
+<div id="onflow" class="mflow" style="z-index:69"><div class="mbody" id="onBody"></div></div>
+<div id="shflow" class="mflow" style="z-index:47"><div class="mtop"><span class="mback" onclick="$('shflow').classList.remove('show')">‹</span><b>Write a Short</b></div><div class="mbody"><div class="dim" style="margin:0 0 6px;font-size:13px">A short is a complete story you can read in one sitting. Write 300 to 6,000 words.</div><div class="fl"><i>*</i>Title</div><input id="shT" class="tin" autocomplete="off" placeholder="Give your short a title" oninput="if(this.value.length>60)this.value=this.value.slice(0,60)"><div class="fl"><i>*</i>Genre</div><select id="shG" class="tin"><option value="">Select</option></select><div class="fl"><i>*</i>Story</div><textarea id="shX" class="edtx" style="min-height:300px" placeholder="Write your short story here..." oninput="shCount()"></textarea><div id="shMsg" style="display:none;font-weight:800;font-size:15px;text-align:center;margin-top:10px"></div><div class="dim" style="text-align:right"><span id="shW">0</span> words (min 300)</div><button class="mbtn" style="margin:20px 0" onclick="pubShort()">Publish short</button></div></div>
+<div id="asheet" class="msheet" onclick="if(event.target===this)this.classList.remove('show')"><div class="msbox"><div class="mitem" onclick="doEdit()">Edit story</div><div class="mitem" onclick="bookStats()">Stats</div><div class="mitem" style="color:#ff5a5a;border-bottom:0" onclick="doDelete()">Delete story</div></div></div>
+<div id="toast" class="toast"></div>
+<div class="bottom" id="bottomNav"><div id="nav-library" onclick="openMain('libraryView')"><svg viewBox="0 0 24 24"><path d="M12 6c-1.5-1.5-4-2-8-2v14c4 0 6.5.5 8 2 1.5-1.5 4-2 8-2V4c-4 0-6.5.5-8 2z"/><path d="M12 6v14"/></svg>Library</div><div id="nav-discover" onclick="openMain('discoverView')"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg>Discover</div><div id="nav-shorts" onclick="openMain('shortsView')"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z"/></svg>Makshorts</div><div id="nav-rank" onclick="openMain('rankView')"><svg viewBox="0 0 24 24"><path d="M8 4h8v6a4 4 0 0 1-8 0z"/><path d="M8 6H4v1a3 3 0 0 0 4 3M16 6h4v1a3 3 0 0 1-4 3"/><path d="M12 14v4M8 20h8"/></svg>Rank</div><div id="nav-profile" onclick="openMain('profileView')"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.5-6 8-6s8 2 8 6"/></svg>Profile</div></div>
+<script>
+  window.MAKNOVELS_API_URL = window.location.origin;
+</script>
+<script src="app.js"></script>
+</body>
+</html>

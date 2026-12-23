@@ -1,0 +1,191 @@
+MAKNOVELS AUTHOR AGREEMENT
+NON-EXCLUSIVE CONTRACT ONLY
+
+USE THIS VERSION ONLY IF THE CONTRACT TYPE IS NON-EXCLUSIVE.
+DO NOT USE THIS VERSION FOR EXCLUSIVE BOOKS.
+
+Contract code: {{contract_code}}
+Date: {{date}}
+
+PARTIES
+
+MakNovels: [Company legal name], of [registered address] ("MakNovels")
+
+Author: {{author_full_name}}, pen name {{author_pen_name}}, email {{author_email}}, country {{author_country}} (the "Author")
+
+CONTRACT DETAILS
+
+Book: {{book_title}}
+Contract type: NON-EXCLUSIVE
+Senior Editor: {{senior_editor}}
+Effective date: the date the Senior Editor signs for MakNovels
+
+1. WHAT THESE WORDS MEAN
+
+1.1 "Book" is the story named above, including every chapter the Author publishes on MakNovels.
+1.2 "Platform" is the MakNovels website and apps.
+1.3 "Gems" are in-app credits readers use to unlock locked chapters.
+1.4 "Senior Editor" is the MakNovels editor who reviews the Author's application and signs this contract for MakNovels.
+1.5 "Net Revenue" is money MakNovels actually receives from readers for the Book, after [payment fees, refunds and taxes].
+1.6 "Signed book" is a Book that both the Author and the Senior Editor have signed.
+
+2. CONTRACT TYPE - NON-EXCLUSIVE ONLY
+
+2.1 This contract is NON-EXCLUSIVE. This type applies unless changed by a written amendment signed by both sides.
+2.2 The Author may accept or decline this contract.
+2.3 The Senior Editor chooses the contract type. This version applies only when NON-EXCLUSIVE is chosen.
+2.4 The Author may also publish the Book on other platforms.
+2.5 The Author must keep the MakNovels version original, complete and up to date.
+2.6 Non-exclusive books are NOT eligible for exclusive-only bonuses. This contract has no signing bonus or Monthly Attendance Bonus.
+
+3. RIGHTS
+
+3.1 The Author keeps copyright. This agreement does not transfer ownership to MakNovels.
+3.2 The Author permits MakNovels to publish, display, distribute and promote the Book on the Platform, in free and locked chapters, in supported formats.
+3.3 MakNovels may use the Book's title, cover, synopsis, tags, and the Author's pen name and short bio to promote it.
+3.4 No translation, audio, film, game, merchandise or AI-training rights are granted. Each requires a separate written agreement that the Author may refuse.
+3.5 The permission in this clause ends when this agreement ends, except as stated in clause 15.
+
+4. AUTHOR RIGHTS
+
+The Author may own the Book; receive pen-name credit and timely payment; see monthly earnings and Book statistics; keep personal, ID and payment data private; edit chapters under clause 12; reply to comments; receive a reason for rejection and reapply; request human review of an automatic chapter block and receive an answer within [number] days; contact the Senior Editor; end this agreement and recover rights under clause 15; retain all rights not expressly granted; and raise payment complaints within [number] days.
+
+5. AUTHOR DUTIES
+
+The Author promises to publish original work without infringement; hold the rights needed to publish; follow Schedule B; update at the schedule stated in the application [update frequency]; avoid duplicate chapters; give accurate and updated information; use one MakNovels account and not share login details; and not manipulate earnings, views, rankings or records. [Choose and finalize one: the Author writes the text without AI-generation tools (spelling and grammar tools allowed); OR the Author discloses AI assistance.]
+
+6. MAKNOVELS DUTIES
+
+After both signatures MakNovels will publish the Book on the Platform; apply its promotion rules fairly; show accurate monthly earnings; pay amounts due under clause 9; protect personal data under clause 17; provide a Senior Editor contact; notify the Author before a change to terms affects earnings; and apply the same rules fairly.
+
+7. SENIOR EDITOR
+
+7.1 The Senior Editor reviews the application, chooses a contract type, sends the contract and signs for MakNovels.
+7.2 If the Author linked an account to a Senior Editor by code or link, that editor handles the application. After signing, the link is permanent and only a Super Admin may change it.
+7.3 The Senior Editor may mark the Book Complete; the Author may ask for review.
+7.4 The Senior Editor may lock or unlock chapters under clause 8.
+7.5 The Senior Editor will reply within [number] working days.
+
+8. PAY TO READ - NON-EXCLUSIVE ONLY
+
+8.1 Readers unlock locked chapters with Gems.
+8.2 Chapters 1 to 5 are free. From chapter 6, chapters are locked.
+8.3 The Senior Editor may lock or unlock chapters only after Pay To Read is enabled for the Author.
+8.4 The app explains locked chapters and Gems; MakNovels sets Gem and chapter prices.
+8.5 MakNovels will not apply a different automatic lock rule.
+
+9. PAYMENT - NON-EXCLUSIVE ONLY
+
+9.1 MakNovels receives money from Gem purchases first, then pays the Author 50 percent of what readers spend on this Book; MakNovels keeps the other 50 percent.
+9.2 Each Gem purchase spent on the Book is recorded with the Author and MakNovels shares.
+9.3 There is no signing bonus and no Monthly Attendance Bonus under this contract.
+9.4 Tips: readers may send gifts priced US$1 to US$50; the amount is added to Author income [minus payment-provider fees].
+9.5 Referral bonuses follow the in-app Referral Program rules.
+9.6 Monthly earnings are paid on the 15th of the following month. Authors cannot withdraw at other times.
+9.7 The Income page shows the amount and "Payable on the 15th of [next month]".
+9.8 Payment goes to the saved payout method, whose account name must match the Author's legal name.
+9.9 Mobile Money is available where supported; otherwise payment is by bank transfer or PayPal.
+9.10 Currency is [currency]. Conversion uses [rate source]; [party] pays bank and transfer fees.
+9.11 If no valid payout method exists, payment is held until one is added. The Author handles taxes; MakNovels may withhold legally required tax or request tax forms.
+9.12 Overpayments caused by refunds, reversals or error may be deducted from future payments.
+
+10. IDENTITY AND ACCOUNT
+
+10.1 The Author's full name is used on the application, contract and payout details.
+10.2 ID name must match the profile name; MakNovels checks this before continuing and when the Author applies.
+10.3 After signing, the Author's full name is locked.
+10.4 MakNovels may review suspected duplicate accounts and ask questions before action.
+
+11. CONTENT AND ORIGINALITY
+
+11.1 The Book follows Schedule B.
+11.2 MakNovels may hide, change how the Book is shown or remove content that breaches this agreement, content standards or law.
+11.3 MakNovels gives the reason before removal unless law or safety requires immediate action.
+
+12. UPDATING AND QUALITY
+
+12.1 Chapters should be at least [700] words; ideal length is [700 to 1,100] words.
+12.2 The Author may edit chapters. A published chapter of a signed Book may not be removed without [number] days' notice.
+12.3 After [number] days without an update, the Senior Editor may mark the Book paused and will notify the Author first.
+12.4 The Author will fix reasonably identified problems, including repeated content or serious quality issues.
+
+13. PROMOTION
+
+13.1 Signed books may appear on Discover and in search.
+13.2 A Book appears on Discover only after both parties sign.
+13.3 Promotion duration and placement are MakNovels' decision and do not guarantee earnings.
+13.4 Contest participation is optional.
+
+14. COMPLETED BOOKS
+
+14.1 When the Senior Editor marks the Book Complete, readers see a Completed label.
+14.2 Earnings continue under this agreement.
+
+15. ENDING THIS AGREEMENT
+
+15.1 Either side may end this agreement with [number] days' written notice.
+15.2 MakNovels may end it immediately for serious breach, including plagiarism, false information, fraud or illegal content.
+15.3 The Author may end it immediately if MakNovels fails to pay amounts due within [number] days after written notice.
+15.4 When it ends MakNovels pays earnings due; may keep the Book available for up to [number] days for readers; all clause 3 rights return to the Author; and no exclusivity remains.
+15.5 Terms that by nature continue, including payment owed, clause 17 and clause 19, remain effective.
+
+16. CONFIDENTIALITY
+
+Each side keeps private information, including payout details and non-public earnings, confidential unless disclosure is legally required. The Author may share this agreement with legal, accounting and tax advisers.
+
+17. PRIVACY AND DATA
+
+17.1 MakNovels uses personal information, ID documents, signatures and payment details to review the application, run this agreement, pay the Author, prevent fraud and meet legal duties.
+17.2 These data are stored securely and not shared with other users.
+17.3 The drawn signature is saved as an image and a copy of the signed agreement is saved for both parties.
+17.4 The Author may request personal data at [privacy email].
+
+18. RESPONSIBILITY
+
+18.1 The Author is responsible for losses caused by breach of clause 5.
+18.2 MakNovels is responsible for losses caused by its serious breach, limited to [amount or formula] unless law prohibits the limit.
+18.3 Neither side is responsible for indirect losses such as lost profits.
+18.4 Neither side is responsible for delays outside its control, including natural disasters, war, or power or internet failure.
+
+19. LAW AND DISPUTES
+
+This agreement is governed by [governing law]. The parties first try to resolve disputes through discussion for [number] days; unresolved disputes go to [courts or arbitration, and where].
+
+20. SIGNING
+
+20.1 The Senior Editor sends this agreement in-app. The Author reads it and confirms agreement.
+20.2 The Author draws a signature. The status becomes Awaiting Senior Editor Signature.
+20.3 The Senior Editor signs the same agreement. It is complete only after both signatures.
+20.4 After both signatures the Book is signed and may appear on Discover.
+20.5 The app records drawn signatures, signer accounts and timestamps. Do not treat a drawn signature as a cryptographic or legally verified electronic signature unless a recognized provider is integrated.
+
+21. GENERAL
+
+This is the whole agreement about the Book and replaces prior discussions. Changes must be written and accepted by both parties. The Author may not transfer it; MakNovels may transfer it to a business successor and will notify the Author. If a part is invalid, the rest remains. Notices are sent by email and in-app and treated as received when sent unless delivery fails. This agreement is in English.
+
+SIGNATURES - NON-EXCLUSIVE
+
+Author: {{author_full_name}}    Signature: [drawn in app]    Date: {{author_signed_date}}
+MakNovels, by Senior Editor: {{senior_editor}}    Signature: [drawn in app]    Date: {{admin_signed_date}}
+
+SCHEDULE A: AUTHOR INFORMATION - NON-EXCLUSIVE
+
+Legal name: {{author_full_name}}
+Pen name: {{author_pen_name}}
+ID category: {{id_category}}
+ID number: {{id_number}}
+Country: {{author_country}}
+Email: {{author_email}}
+Phone: {{author_phone}}
+Payout method: [Mobile Money, Bank Transfer or PayPal], stored securely in the app
+Additional information: [optional]
+
+SCHEDULE B: CONTENT STANDARDS - NON-EXCLUSIVE
+
+The Book must not contain: sexual content involving minors; hate speech or discrimination based on race, sex, religion, nationality, disability, sexual orientation or age; harassment, threats or targeting a real person; promotion of illegal activity or self-harm; copied or plagiarized text; spam, scams or unrelated advertising; or another person's private information. MakNovels may update these standards and will notify Authors.
+
+SCHEDULE C: PAYMENT SUMMARY - NON-EXCLUSIVE ONLY
+
+Chapters 1 to 5 are free; chapter 6 onward is locked. The Author receives 50 percent of what readers spend on the Book. No signing bonus or Monthly Attendance Bonus applies. US$1 to US$50 tips are added to Author income. Earnings are paid on the 15th of the following month.
+
+Draft template: replace bracketed business/legal blanks and obtain qualified legal review before production use.
